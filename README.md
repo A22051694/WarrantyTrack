@@ -1,7 +1,7 @@
 # WarrantyTrack
 
+```mermaid
 erDiagram
-
     CATEGORIES ||--o{ RECEIPTS : categorizes
     RECEIPTS ||--o{ RECEIPT_IMAGES : has
     RECEIPTS ||--o{ REMINDERS : triggers
@@ -44,3 +44,4 @@ erDiagram
         boolean enabled
         long created_at
     }
+```
