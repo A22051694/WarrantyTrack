@@ -1,1 +1,30 @@
-/build
+# Module-level .gitignore for Android app module
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Gradle
+**/build/
+.gradle/
+
+# Local config
+local.properties
+
+# IntelliJ/Android Studio
+*.iml
+/.idea/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Native build
+.externalNativeBuild
+.cxx
+
+# Misc
+.DS_Store
+Thumbs.db
+

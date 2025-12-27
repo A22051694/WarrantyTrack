@@ -1,0 +1,53 @@
+# Android/IntelliJ/Gradle ignores
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio files
+*.iml
+*.ipr
+*.iws
+/.idea/
+/.idea/*
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Native build
+.externalNativeBuild
+.cxx
+
+# Keystore files
+*.jks
+*.keystore
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Android studio captures and outputs
+/captures
+/outputs/
+
+# Ignore log and temp files
+*.log
+*.tmp
+
+# Keep the file tidy
