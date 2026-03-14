@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Primary brand -->
+    <color name="colorPrimary">#006D3A</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#D5E8D0</color>
+    <color name="colorOnPrimaryContainer">#00220A</color>
+
+    <!-- Secondary / accents -->
+    <color name="colorSecondary">#34675C</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#DCEFE2</color>
+    <color name="colorOnSecondaryContainer">#062016</color>
+
+    <!-- Surfaces & background -->
+    <color name="colorSurface">#FBFDF8</color>
+    <color name="colorOnSurface">#111827</color>
+    <color name="colorBackground">#FBFDF8</color>
+    <color name="colorOnBackground">#111827</color>
+
+    <!-- Error -->
+    <color name="colorError">#B00020</color>
+    <color name="colorOnError">#FFFFFF</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- Elevation overlays / subtle tones -->
+    <color name="colorSurfaceVariant">#E6EFE6</color>
+    <color name="colorOnSurfaceVariant">#475057</color>
 </resources>

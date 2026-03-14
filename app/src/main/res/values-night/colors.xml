@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme variants -->
+    <color name="colorPrimary">#7AD49A</color>
+    <color name="colorOnPrimary">#00321A</color>
+    <color name="colorPrimaryContainer">#004F27</color>
+    <color name="colorOnPrimaryContainer">#D5E8D0</color>
+
+    <color name="colorSecondary">#8CCFBF</color>
+    <color name="colorOnSecondary">#00241A</color>
+    <color name="colorSecondaryContainer">#114F3B</color>
+    <color name="colorOnSecondaryContainer">#DCEFE2</color>
+
+    <color name="colorSurface">#0F1720</color>
+    <color name="colorOnSurface">#E6EEF0</color>
+    <color name="colorBackground">#071018</color>
+    <color name="colorOnBackground">#E6EEF0</color>
+
+    <color name="colorError">#FFB4AB</color>
+    <color name="colorOnError">#410002</color>
+
+    <color name="colorSurfaceVariant">#123028</color>
+    <color name="colorOnSurfaceVariant">#B8C6C1</color>
+</resources>

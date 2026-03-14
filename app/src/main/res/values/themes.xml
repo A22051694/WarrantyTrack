@@ -1,9 +1,61 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.WarrantyTrack" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Color roles -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/colorOnPrimaryContainer</item>
+
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSecondaryContainer">@color/colorSecondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/colorOnSecondaryContainer</item>
+
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+
+        <!-- Shape and component defaults -->
+        <item name="materialCardViewStyle">@style/Widget.WarrantyTrack.MaterialCardView</item>
+        <item name="toolbarStyle">@style/Widget.WarrantyTrack.MaterialToolbar</item>
+        <item name="shapeAppearanceSmallComponent">@style/Shape.CornerExtraLarge</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.CornerExtraLarge</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.CornerExtraLarge</item>
     </style>
 
     <style name="Theme.WarrantyTrack" parent="Base.Theme.WarrantyTrack" />
+
+    <!-- Shapes -->
+    <style name="Shape.CornerExtraLarge" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="Widget.WarrantyTrack.MaterialCardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardUseCompatPadding">true</item>
+        <item name="strokeColor">?attr/colorOnSurface</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Toolbar style used by MaterialToolbar -->
+    <style name="Widget.WarrantyTrack.MaterialToolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@color/colorOnPrimary</item>
+        <item name="subtitleTextColor">@color/colorOnPrimary</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+
+    <!-- Theme overlay for the toolbar so we can apply it directly in layout -->
+    <style name="ThemeOverlay.WarrantyTrack.ActionBar" parent="ThemeOverlay.Material3.ActionBar">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@color/colorOnPrimary</item>
+        <item name="subtitleTextColor">@color/colorOnPrimary</item>
+    </style>
 </resources>
