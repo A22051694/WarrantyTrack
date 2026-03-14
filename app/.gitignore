@@ -1,30 +1,82 @@
-# Module-level .gitignore for Android app module
+# Android/IntelliJ/Gradle ignores
 
 # Built application files
 *.apk
 *.ap_
 *.aab
 
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
 # Gradle
-**/build/
 .gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
 
-# Local config
-local.properties
-
-# IntelliJ/Android Studio
+# Android Studio files
 *.iml
-/.idea/
+*.ipr
+*.iws
+.idea/
+/captures
+*.hprof
 
-# Keystore files
-*.jks
-*.keystore
+# User-specific IDE settings
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/libraries/
+.idea/caches/
+.idea/assetWizardSettings.xml
+.idea/navEditor.xml
+.idea/usage.statistics.xml
+.idea/recentProjects.xml
+.idea/shelf/
+.idea/sonarlint/
+
+# Local configuration file (sdk path, etc)
+local.properties
+secrets.properties
 
 # Native build
 .externalNativeBuild
 .cxx
 
-# Misc
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
+# Caches and Temporary files
+.kotlin/
+.editorconfig
+*.tmp
+*.log
 .DS_Store
 Thumbs.db
+desktop.ini
+.Spotlight-V100
+.Trashes
 
+# Android Studio captures and outputs
+/outputs/
+/lint/
+/reports/
+
+# Misc
+*.toml
+plan.md
+
+settings.gradle.kts
+.gitignore
+.gitignore
